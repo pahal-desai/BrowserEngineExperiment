@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Nova Test Page</title>
+    <style>
+        body {
+            background-color: white;
+            color: #333333;
+            margin: 20px;
+            font-size: 16px;
+        }
+
+        h1 {
+            color: navy;
+            font-size: 32px;
+            margin-bottom: 16px;
+        }
+
+        h2 {
+            color: #444444;
+            font-size: 24px;
+            margin-top: 20px;
+            margin-bottom: 10px;
+        }
+
+        p {
+            margin-bottom: 10px;
+        }
+
+        .highlight {
+            background-color: yellow;
+            padding: 5px;
+        }
+
+        #info-box {
+            background-color: #e8f4fd;
+            padding: 15px;
+            margin-top: 20px;
+            border-width: 2px;
+            border-color: #2196f3;
+        }
+
+        .warning {
+            background-color: #fff3e0;
+            color: #e65100;
+            padding: 10px;
+            margin-top: 10px;
+            border-width: 1px;
+            border-color: #ff9800;
+        }
+
+        .success {
+            background-color: #e8f5e9;
+            color: #2e7d32;
+            padding: 10px;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Nova</h1>
+    <p>This page is rendered by the Nova browser engine — built entirely from scratch in Rust.</p>
+
+    <h2>Features</h2>
+    <p>Nova implements its own HTML parser, CSS parser, style engine, layout engine, and renderer.</p>
+    <p class="highlight">No existing browser engine is used. This is 100% independent.</p>
+
+    <div id="info-box">
+        <h2>How It Works</h2>
+        <p>HTML is tokenized and parsed into a DOM tree.</p>
+        <p>CSS rules are matched against DOM elements.</p>
+        <p>Styles are computed with cascade and specificity.</p>
+        <p>Layout produces positioned boxes.</p>
+        <p>The renderer paints everything to a pixel buffer.</p>
+    </div>
+
+    <div class="warning">
+        <p>This is an early experiment. Many HTML and CSS features are not yet supported.</p>
+    </div>
+
+    <div class="success">
+        <p>If you can see this rendered correctly, Nova is working!</p>
+    </div>
+</body>
+</html>

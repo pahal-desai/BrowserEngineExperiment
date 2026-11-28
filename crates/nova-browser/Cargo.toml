@@ -1,0 +1,20 @@
+[package]
+name = "nova-browser"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Main executable for the Nova browser engine"
+
+[[bin]]
+name = "nova-browser"
+path = "src/main.rs"
+
+[dependencies]
+nova-core = { workspace = true }
+nova-html = { workspace = true }
+nova-dom = { workspace = true }
+nova-css = { workspace = true }
+nova-style = { workspace = true }
+nova-layout = { workspace = true }
+nova-render = { workspace = true }
+nova-network = { workspace = true }
