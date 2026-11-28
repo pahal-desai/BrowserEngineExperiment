@@ -1,0 +1,9 @@
+[package]
+name = "nova-css"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "CSS tokenizer and parser for the Nova browser engine"
+
+[dependencies]
+nova-core = { workspace = true }
