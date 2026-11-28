@@ -27,10 +27,7 @@ impl Color {
 
     /// Convert to a packed u32 in 0xAARRGGBB format.
     pub fn to_argb_u32(self) -> u32 {
-        (self.a as u32) << 24
-            | (self.r as u32) << 16
-            | (self.g as u32) << 8
-            | (self.b as u32)
+        (self.a as u32) << 24 | (self.r as u32) << 16 | (self.g as u32) << 8 | (self.b as u32)
     }
 
     /// Convert to a packed u32 in 0x00RRGGBB format (for softbuffer).
