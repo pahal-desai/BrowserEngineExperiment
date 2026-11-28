@@ -1,0 +1,11 @@
+[package]
+name = "nova-layout"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Layout engine for the Nova browser engine"
+
+[dependencies]
+nova-core = { workspace = true }
+nova-dom = { workspace = true }
+nova-style = { workspace = true }
