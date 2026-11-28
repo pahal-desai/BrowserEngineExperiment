@@ -3,6 +3,7 @@ name = "nova-browser"
 version.workspace = true
 edition.workspace = true
 license.workspace = true
+repository.workspace = true
 description = "Main executable for the Nova browser engine"
 
 [[bin]]

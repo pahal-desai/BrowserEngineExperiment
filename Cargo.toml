@@ -29,7 +29,12 @@ nova-layout = { path = "crates/nova-layout" }
 nova-render = { path = "crates/nova-render" }
 nova-network = { path = "crates/nova-network" }
 
-# External infrastructure dependencies (NOT browser engine components)
-# winit - cross-platform window creation (like GLFW/SDL, not a browser)
-# softbuffer - CPU-based pixel buffer display
-# tiny-skia - 2D software rasterizer (like Cairo, not a browser engine)
+# External infrastructure dependencies (NOT browser engine components — see ARCHITECTURE.md).
+# All HTML/CSS parsing, DOM, style resolution, layout, and software rasterization are built by Nova.
+#
+# winit: Cross-platform OS window creation and input/event loop (Wayland + X11 via dlopen;
+#        no libxcb-dev or libxkbcommon-dev headers required).
+winit = "0.30.13"
+# softbuffer: Cross-platform CPU 0x00RRGGBB pixel-buffer surface presentation to the OS window
+#             (pairs with winit via raw-window-handle 0.6; nova-render builds its own software rasterizer rather than tiny-skia).
+softbuffer = "0.4.8"
