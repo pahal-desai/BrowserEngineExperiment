@@ -1,0 +1,11 @@
+[package]
+name = "nova-style"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Style resolution and computed values for the Nova browser engine"
+
+[dependencies]
+nova-core = { workspace = true }
+nova-dom = { workspace = true }
+nova-css = { workspace = true }
