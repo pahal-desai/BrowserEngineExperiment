@@ -1,0 +1,10 @@
+[package]
+name = "nova-html"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "HTML tokenizer and tree builder for the Nova browser engine"
+
+[dependencies]
+nova-core = { workspace = true }
+nova-dom = { workspace = true }
