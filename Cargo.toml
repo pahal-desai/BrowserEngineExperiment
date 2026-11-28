@@ -1,0 +1,35 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/nova-core",
+    "crates/nova-html",
+    "crates/nova-dom",
+    "crates/nova-css",
+    "crates/nova-style",
+    "crates/nova-layout",
+    "crates/nova-render",
+    "crates/nova-network",
+    "crates/nova-browser",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+repository = "https://github.com/pahal-desai/BrowserEngineExperiment"
+
+[workspace.dependencies]
+# Internal crates
+nova-core = { path = "crates/nova-core" }
+nova-html = { path = "crates/nova-html" }
+nova-dom = { path = "crates/nova-dom" }
+nova-css = { path = "crates/nova-css" }
+nova-style = { path = "crates/nova-style" }
+nova-layout = { path = "crates/nova-layout" }
+nova-render = { path = "crates/nova-render" }
+nova-network = { path = "crates/nova-network" }
+
+# External infrastructure dependencies (NOT browser engine components)
+# winit - cross-platform window creation (like GLFW/SDL, not a browser)
+# softbuffer - CPU-based pixel buffer display
+# tiny-skia - 2D software rasterizer (like Cairo, not a browser engine)
